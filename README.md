@@ -1,0 +1,162 @@
+# AI Multi-Agent CRM Automation Platform
+
+Production-style, stateful CRM automation system built with LangGraph, LangChain, FastAPI, Streamlit, SMTP/IMAP, and Google Calendar API.  
+The platform orchestrates multiple specialized agents to automate lead qualification, outreach, response handling, meeting scheduling, and post-call analytics.
+
+---
+
+## Overview
+
+This project demonstrates an end-to-end customer acquisition workflow managed by a supervisor agent.  
+It is designed as a practical reference implementation for multi-agent orchestration with human-in-the-loop approvals.
+
+## Architecture (Mermaid)
+
+High-level data flow: **Lead → Supervisor → specialized agents → LLM/tools → CRM & channels**.
+
+```mermaid
+flowchart TB
+    subgraph Sources["Input"]
+        LD[("Leads / synthetic data")]
+    end
+    subgraph Sup["Supervisor (LangGraph)"]
+        SV[Supervisor orchestration & state]
+    end
+    subgraph Agents["Specialized agents"]
+        A1[Lead discovery & scoring]
+        A2[Interaction + LLM drafts]
+        A3[Scheduler & calendar]
+        A4[Call analytics]
+    end
+    subgraph External["Integrations"]
+        LLM[(LLM API)]
+        SMTP[SMTP / IMAP email]
+        CAL[Google Calendar]
+        OUT[Pipeline outputs / summary.txt]
+    end
+    LD --> SV
+    SV --> A1
+    SV --> A2
+    SV --> A3
+    SV --> A4
+    A2 --> LLM
+    A2 --> SMTP
+    A3 --> CAL
+    A1 --> OUT
+    A4 --> OUT
+```
+
+![Platform Dashboard Screenshot](docs/assets/platform-dashboard-overview.svg)
+
+### Workflow
+
+1. **Lead Discovery Agent**
+   - Scores synthetic B2B leads and prioritizes high-intent accounts.
+
+2. **Interaction Agent**
+   - Generates personalized outreach drafts.
+   - Supports manual approval before send.
+   - Sends emails via SMTP and monitors replies over IMAP.
+
+3. **Scheduler Agent**
+   - Parses availability from incoming responses.
+   - Creates meeting events through Google Calendar API.
+
+4. **Analytics Agent**
+   - Processes call transcripts.
+   - Produces summaries, key pain points, and next actions.
+   - Persists outputs to `summary.txt`.
+
+5. **Supervisor Agent**
+   - Coordinates stateful, cross-agent execution.
+   - Tracks progression and transitions between pipeline stages.
+
+---
+
+## Core Capabilities
+
+| Capability | Description |
+|---|---|
+| Lead Prioritization | AI-assisted ranking of prospect intent |
+| Outreach Automation | LLM-generated, editable email drafts |
+| Reply Detection | Inbox polling and response capture via IMAP |
+| Meeting Scheduling | Automated calendar event creation |
+| Call Insight Extraction | Transcript analysis and action recommendations |
+| Operational Visibility | Streamlit dashboard with pipeline status |
+
+---
+
+## Tech Stack
+
+- Python
+- LangGraph + LangChain
+- Streamlit
+- FastAPI
+- SMTP / IMAP
+- Google Calendar API
+- OpenAI-compatible LLM provider
+
+---
+
+## Getting Started
+
+### 1) Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 2) Configure environment variables
+
+Create a `.env` file in the project root:
+
+```env
+SMTP_EMAIL=your-email@gmail.com
+SMTP_PASS=your-app-password
+IMAP_EMAIL=your-email@gmail.com
+IMAP_PASS=your-app-password
+OPENAI_API_KEY=your-api-key
+```
+
+### 3) Configure Google Calendar access
+
+1. Enable Calendar API in Google Cloud.
+2. Download OAuth client credentials as `credentials.json`.
+3. Place `credentials.json` in the project root.
+4. Run once and complete OAuth consent.
+5. Confirm that `token.json` is generated.
+
+---
+
+## Run
+
+### Streamlit interface
+
+```bash
+streamlit run streamlit_app.py
+```
+
+### Supervisor workflow (CLI)
+
+```bash
+python main.py
+```
+
+---
+
+## Project Structure
+
+- `main.py`: supervisor execution entry point
+- `streamlit_app.py`: dashboard and approval interface
+- `Agents/`: agent implementations and orchestration logic
+- `tools.py`: tool integrations used by agents
+- `synthetic_clients.json`: demo lead dataset
+- `call_transcripts.json`: demo transcript input
+- `summary.txt`: generated analytics output
+
+---
+
+## Notes
+
+- Sample datasets are synthetic and safe for demonstration.
+- Replace synthetic data sources with production connectors for real deployments.
