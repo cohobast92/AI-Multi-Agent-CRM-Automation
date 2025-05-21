@@ -160,3 +160,5 @@ python main.py
 
 - Sample datasets are synthetic and safe for demonstration.
 - Replace synthetic data sources with production connectors for real deployments.
+
+- Fix the off-by-one error in the date range iterator
