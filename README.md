@@ -162,3 +162,5 @@ python main.py
 - Replace synthetic data sources with production connectors for real deployments.
 
 - Fix the off-by-one error in the date range iterator
+
+- Remove the deprecated wrapper and use the library API directly
