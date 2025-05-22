@@ -164,3 +164,5 @@ python main.py
 - Fix the off-by-one error in the date range iterator
 
 - Remove the deprecated wrapper and use the library API directly
+
+- Clean up the commented-out code that was left from debugging
