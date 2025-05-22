@@ -4,3 +4,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Correct typo in the error message shown when validation fails
+
+# Improve the default config so it works out of the box for dev
