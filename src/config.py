@@ -8,3 +8,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Update the deployment docs with the new environment variables
+
+# Fix the encoding issue when reading config files with non-ASCII
