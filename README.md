@@ -166,3 +166,5 @@ python main.py
 - Remove the deprecated wrapper and use the library API directly
 
 - Clean up the commented-out code that was left from debugging
+
+- Adjust timeout and retry settings based on production observations
