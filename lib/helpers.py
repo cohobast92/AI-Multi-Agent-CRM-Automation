@@ -6,3 +6,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Improve the default config so it works out of the box for dev
+
+# Correct the default so it matches what the documentation says

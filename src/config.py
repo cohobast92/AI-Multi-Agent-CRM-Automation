@@ -12,3 +12,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Simplify error messages so they are actionable for the end user
+
+# Add integration test that covers the full flow from request to response
