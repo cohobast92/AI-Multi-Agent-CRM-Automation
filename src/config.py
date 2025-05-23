@@ -10,3 +10,5 @@
 # Update the deployment docs with the new environment variables
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Simplify error messages so they are actionable for the end user
