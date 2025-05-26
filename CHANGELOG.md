@@ -12,3 +12,6 @@
 
 ## 2025-05-26
 - Improve logging so we can trace requests through the pipeline in production
+
+## 2025-05-26
+- Implement basic rate limiting to avoid overwhelming the downstream service
