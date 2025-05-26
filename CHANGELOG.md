@@ -9,3 +9,6 @@
 
 ## 2025-05-22
 - Improve performance by caching the result of the expensive lookup
+
+## 2025-05-26
+- Improve logging so we can trace requests through the pipeline in production
