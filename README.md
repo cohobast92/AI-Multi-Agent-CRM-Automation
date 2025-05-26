@@ -168,3 +168,5 @@ python main.py
 - Clean up the commented-out code that was left from debugging
 
 - Adjust timeout and retry settings based on production observations
+
+- Refactor config loading into a separate module for better testability
