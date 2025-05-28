@@ -8,3 +8,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Refactor the data layer to separate read and write paths
