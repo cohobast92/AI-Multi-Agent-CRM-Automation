@@ -8,3 +8,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Correct the default so it matches what the documentation says
+
+# Implement proper backoff with jitter for the retry logic
