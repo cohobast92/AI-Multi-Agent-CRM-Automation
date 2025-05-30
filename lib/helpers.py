@@ -10,3 +10,5 @@
 # Correct the default so it matches what the documentation says
 
 # Implement proper backoff with jitter for the retry logic
+
+# Clean up the deprecated alias and point callers to the new name
