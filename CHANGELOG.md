@@ -15,3 +15,6 @@
 
 ## 2025-05-26
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+## 2025-05-30
+- Simplify the auth flow by using a single token source

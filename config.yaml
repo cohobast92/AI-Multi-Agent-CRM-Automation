@@ -6,3 +6,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Handle the redirect response and follow it to get the final resource
+
+# Improve the startup time by lazy-loading the heavy modules
