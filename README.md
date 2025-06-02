@@ -172,3 +172,5 @@ python main.py
 - Refactor config loading into a separate module for better testability
 
 - Implement request ID propagation for better tracing across services
+
+- Add a comment explaining why we disable the linter on this line
