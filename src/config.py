@@ -18,3 +18,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Refactor the helper to accept an optional callback for progress
+
+# Update the license file and add the new third-party notices
