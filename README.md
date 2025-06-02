@@ -176,3 +176,5 @@ python main.py
 - Add a comment explaining why we disable the linter on this line
 
 - Handle timeout gracefully and return a clear error to the caller
+
+- Handle missing optional field in the response without raising
