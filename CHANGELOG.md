@@ -18,3 +18,6 @@
 
 ## 2025-05-30
 - Simplify the auth flow by using a single token source
+
+## 2025-06-02
+- Improve test coverage for the helpers module to above 90%

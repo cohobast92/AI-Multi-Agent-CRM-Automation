@@ -8,3 +8,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Support optional config file path via env var for easier deployment
