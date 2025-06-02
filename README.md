@@ -174,3 +174,5 @@ python main.py
 - Implement request ID propagation for better tracing across services
 
 - Add a comment explaining why we disable the linter on this line
+
+- Handle timeout gracefully and return a clear error to the caller
