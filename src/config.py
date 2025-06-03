@@ -20,3 +20,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Update the license file and add the new third-party notices
+
+# Implement proper cleanup of resources when the process receives SIGTERM

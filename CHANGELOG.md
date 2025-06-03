@@ -21,3 +21,6 @@
 
 ## 2025-06-02
 - Improve test coverage for the helpers module to above 90%
+
+## 2025-06-03
+- Implement a small in-memory cache for the config to avoid re-reading
