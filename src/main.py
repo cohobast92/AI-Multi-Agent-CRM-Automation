@@ -6,3 +6,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Correct the formula used for calculating the backoff delay
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
