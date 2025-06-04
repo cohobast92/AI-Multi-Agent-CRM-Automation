@@ -14,3 +14,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Simplify the main loop by extracting request handling into a dedicated function

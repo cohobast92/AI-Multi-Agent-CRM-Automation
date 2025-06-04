@@ -24,3 +24,6 @@
 
 ## 2025-06-03
 - Implement a small in-memory cache for the config to avoid re-reading
+
+## 2025-06-04
+- Support loading config from multiple files with later overriding earlier
