@@ -14,3 +14,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Simplify the main loop by extracting request handling into a dedicated function
