@@ -14,3 +14,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Support environment-specific overrides via separate config files
+
+# Fix the off-by-one error in the date range iterator

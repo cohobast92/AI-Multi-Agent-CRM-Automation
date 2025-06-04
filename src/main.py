@@ -8,3 +8,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Handle edge case when the response body is empty but status is 200
