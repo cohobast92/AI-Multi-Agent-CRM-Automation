@@ -16,3 +16,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Improve performance by caching the result of the expensive lookup

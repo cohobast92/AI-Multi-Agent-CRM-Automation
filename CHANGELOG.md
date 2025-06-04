@@ -27,3 +27,6 @@
 
 ## 2025-06-04
 - Support loading config from multiple files with later overriding earlier
+
+## 2025-06-04
+- Clean up the TODO comments that were already addressed
