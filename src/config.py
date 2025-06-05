@@ -24,3 +24,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Simplify the config merge logic so overrides are predictable
+
+# Update README with installation steps and environment variable documentation

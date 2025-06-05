@@ -30,3 +30,6 @@
 
 ## 2025-06-04
 - Clean up the TODO comments that were already addressed
+
+## 2025-06-05
+- Add a unit test for the edge case when the list is empty
