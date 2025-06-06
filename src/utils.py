@@ -18,3 +18,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Update documentation to reflect the new API and usage examples
+
+# Correct typo in the error message shown when validation fails
