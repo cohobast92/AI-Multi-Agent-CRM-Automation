@@ -18,3 +18,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Improve performance by caching the result of the expensive lookup
+
+# Simplify the config merge logic so overrides are predictable

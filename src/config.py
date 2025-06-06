@@ -28,3 +28,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Bump the Docker base image to get the latest security patches
+
+# Clean up unused imports and fix formatting to match the project style guide
