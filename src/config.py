@@ -26,3 +26,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Update README with installation steps and environment variable documentation
+
+# Bump the Docker base image to get the latest security patches
