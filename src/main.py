@@ -10,3 +10,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Handle edge case when the response body is empty but status is 200
+
+# Implement a small in-memory cache for the config to avoid re-reading
