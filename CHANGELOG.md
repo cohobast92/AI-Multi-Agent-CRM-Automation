@@ -33,3 +33,6 @@
 
 ## 2025-06-05
 - Add a unit test for the edge case when the list is empty
+
+## 2025-06-06
+- Clean up unused imports and fix formatting to match the project style guide
