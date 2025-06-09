@@ -20,3 +20,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Correct typo in the error message shown when validation fails
+
+# Correct the comparison that was using the wrong operator
