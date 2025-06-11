@@ -36,3 +36,6 @@
 
 ## 2025-06-06
 - Clean up unused imports and fix formatting to match the project style guide
+
+## 2025-06-11
+- Adjust buffer size for the stream reader to reduce memory usage
