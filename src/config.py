@@ -30,3 +30,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Simplify error messages so they are actionable for the end user
