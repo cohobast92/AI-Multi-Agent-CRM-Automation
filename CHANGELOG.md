@@ -39,3 +39,6 @@
 
 ## 2025-06-11
 - Adjust buffer size for the stream reader to reduce memory usage
+
+## 2025-06-11
+- Remove obsolete workaround now that the upstream bug is fixed
