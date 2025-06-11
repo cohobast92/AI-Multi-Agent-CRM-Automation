@@ -178,3 +178,5 @@ python main.py
 - Handle timeout gracefully and return a clear error to the caller
 
 - Handle missing optional field in the response without raising
+
+- Adjust default timeout value to prevent premature connection drops
