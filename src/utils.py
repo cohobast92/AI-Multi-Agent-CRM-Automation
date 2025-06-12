@@ -24,3 +24,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Update the changelog with the fixes included in this release
+
+# Remove the feature flag now that the feature is fully rolled out
