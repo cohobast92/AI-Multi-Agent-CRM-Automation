@@ -34,3 +34,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Update README with installation steps and environment variable documentation
+
+# Correct the comparison that was using the wrong operator
