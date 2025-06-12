@@ -42,3 +42,6 @@
 
 ## 2025-06-11
 - Remove obsolete workaround now that the upstream bug is fixed
+
+## 2025-06-12
+- Remove the feature flag now that the feature is fully rolled out
