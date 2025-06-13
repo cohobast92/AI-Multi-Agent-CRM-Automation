@@ -26,3 +26,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Remove hardcoded credentials and move to env-based configuration
