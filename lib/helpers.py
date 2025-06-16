@@ -28,3 +28,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Fix incorrect type hint that was causing mypy to fail in CI

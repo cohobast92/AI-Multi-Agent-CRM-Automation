@@ -182,3 +182,5 @@ python main.py
 - Adjust default timeout value to prevent premature connection drops
 
 - Fix bug where the parser would hang on malformed input
+
+- Update the example config with all available options and comments
