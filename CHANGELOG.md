@@ -45,3 +45,6 @@
 
 ## 2025-06-12
 - Remove the feature flag now that the feature is fully rolled out
+
+## 2025-06-16
+- Improve the error recovery when the database connection is lost

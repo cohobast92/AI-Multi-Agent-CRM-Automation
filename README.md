@@ -180,3 +180,5 @@ python main.py
 - Handle missing optional field in the response without raising
 
 - Adjust default timeout value to prevent premature connection drops
+
+- Fix bug where the parser would hang on malformed input
