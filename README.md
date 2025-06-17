@@ -186,3 +186,5 @@ python main.py
 - Update the example config with all available options and comments
 
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+- Bump the Docker base image to get the latest security patches
