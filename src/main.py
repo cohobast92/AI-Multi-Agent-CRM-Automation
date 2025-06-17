@@ -20,3 +20,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Remove the unused parameter that was left from an old refactor
+
+# Correct typo in the error message shown when validation fails
