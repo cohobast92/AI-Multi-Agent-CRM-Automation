@@ -184,3 +184,5 @@ python main.py
 - Fix bug where the parser would hang on malformed input
 
 - Update the example config with all available options and comments
+
+- Bump minimum Python version to 3.10 and update type hints accordingly

@@ -48,3 +48,6 @@
 
 ## 2025-06-16
 - Improve the error recovery when the database connection is lost
+
+## 2025-06-17
+- Remove the deprecated wrapper and use the library API directly
