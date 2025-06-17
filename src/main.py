@@ -18,3 +18,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Remove the unused parameter that was left from an old refactor
