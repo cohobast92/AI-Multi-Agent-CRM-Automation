@@ -51,3 +51,6 @@
 
 ## 2025-06-17
 - Remove the deprecated wrapper and use the library API directly
+
+## 2025-06-17
+- Update the example config with all available options and comments

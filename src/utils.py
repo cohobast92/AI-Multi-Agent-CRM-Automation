@@ -28,3 +28,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Simplify the config validation by using a declarative schema

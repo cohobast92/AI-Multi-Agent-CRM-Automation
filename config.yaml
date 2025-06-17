@@ -24,3 +24,5 @@
 # Simplify the auth flow by using a single token source
 
 # Correct the docstring to match the actual behavior of the function
+
+# Clean up the formatting and run the linter on the changed files
