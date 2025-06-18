@@ -36,3 +36,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Correct the comparison that was using the wrong operator
+
+# Handle timeout gracefully and return a clear error to the caller
