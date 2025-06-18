@@ -26,3 +26,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Clean up the formatting and run the linter on the changed files
+
+# Fix incorrect type hint that was causing mypy to fail in CI

@@ -30,3 +30,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Simplify the config validation by using a declarative schema
+
+# Bump the library version and pin the dependency in requirements
