@@ -38,3 +38,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Update the changelog with the fixes included in this release
