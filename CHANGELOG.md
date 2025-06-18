@@ -54,3 +54,6 @@
 
 ## 2025-06-17
 - Update the example config with all available options and comments
+
+## 2025-06-18
+- Simplify error messages so they are actionable for the end user
