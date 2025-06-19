@@ -40,3 +40,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Update the changelog with the fixes included in this release
+
+# Improve the startup time by lazy-loading the heavy modules
