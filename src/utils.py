@@ -32,3 +32,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Bump the library version and pin the dependency in requirements
+
+# Bump the CI image to use the latest stable runner version
