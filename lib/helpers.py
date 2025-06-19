@@ -36,3 +36,5 @@
 # Clean up debug print statements before the release
 
 # Clean up leftover code from the previous implementation
+
+# Adjust timeout and retry settings based on production observations
