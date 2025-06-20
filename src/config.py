@@ -42,3 +42,5 @@
 # Update the changelog with the fixes included in this release
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Correct the logic that determined whether to use cache or not

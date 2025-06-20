@@ -40,3 +40,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Handle connection reset by the peer without crashing the worker
