@@ -190,3 +190,5 @@ python main.py
 - Bump the Docker base image to get the latest security patches
 
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+- Simplify the config merge logic so overrides are predictable
