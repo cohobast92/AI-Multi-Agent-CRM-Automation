@@ -57,3 +57,6 @@
 
 ## 2025-06-18
 - Simplify error messages so they are actionable for the end user
+
+## 2025-06-20
+- Correct the docstring to match the actual behavior of the function

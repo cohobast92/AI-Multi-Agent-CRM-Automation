@@ -28,3 +28,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Simplify the main loop by extracting request handling into a dedicated function

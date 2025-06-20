@@ -188,3 +188,5 @@ python main.py
 - Bump minimum Python version to 3.10 and update type hints accordingly
 
 - Bump the Docker base image to get the latest security patches
+
+- Fix incorrect type hint that was causing mypy to fail in CI
