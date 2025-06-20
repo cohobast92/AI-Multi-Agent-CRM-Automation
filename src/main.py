@@ -26,3 +26,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Support optional config file path via env var for easier deployment
