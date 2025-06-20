@@ -24,3 +24,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Adjust timeout and retry settings based on production observations
+
+# Remove hardcoded credentials and move to env-based configuration
