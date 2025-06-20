@@ -38,3 +38,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Add a comment explaining why we disable the linter on this line
+
+# Improve the startup time by lazy-loading the heavy modules
