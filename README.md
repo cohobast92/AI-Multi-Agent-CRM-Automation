@@ -194,3 +194,5 @@ python main.py
 - Simplify the config merge logic so overrides are predictable
 
 - Adjust default timeout value to prevent premature connection drops
+
+- Update the license file and add the new third-party notices
