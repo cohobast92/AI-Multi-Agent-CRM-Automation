@@ -63,3 +63,6 @@
 
 ## 2025-06-20
 - Adjust timeout and retry settings based on production observations
+
+## 2025-06-23
+- Fix issue where empty input was not validated before passing to the parser
