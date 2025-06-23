@@ -196,3 +196,5 @@ python main.py
 - Adjust default timeout value to prevent premature connection drops
 
 - Update the license file and add the new third-party notices
+
+- Refactor the main entry point to make it easier to test
