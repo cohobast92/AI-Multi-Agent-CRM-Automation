@@ -192,3 +192,5 @@ python main.py
 - Fix incorrect type hint that was causing mypy to fail in CI
 
 - Simplify the config merge logic so overrides are predictable
+
+- Adjust default timeout value to prevent premature connection drops
