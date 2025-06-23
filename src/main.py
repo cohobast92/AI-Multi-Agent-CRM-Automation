@@ -28,3 +28,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Support optional config file path via env var for easier deployment
+
+# Handle the duplicate key case by merging the values instead of failing
