@@ -198,3 +198,5 @@ python main.py
 - Update the license file and add the new third-party notices
 
 - Refactor the main entry point to make it easier to test
+
+- Refactor config loading into a separate module for better testability
