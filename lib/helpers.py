@@ -46,3 +46,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Refactor utils to use a single source of truth for default values
+
+# Refactor the data layer to separate read and write paths
