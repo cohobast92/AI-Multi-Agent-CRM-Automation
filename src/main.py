@@ -30,3 +30,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Handle the partial write case and retry the remaining bytes
