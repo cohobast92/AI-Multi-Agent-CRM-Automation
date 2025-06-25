@@ -200,3 +200,5 @@ python main.py
 - Refactor the main entry point to make it easier to test
 
 - Refactor config loading into a separate module for better testability
+
+- Update the changelog with the fixes included in this release
