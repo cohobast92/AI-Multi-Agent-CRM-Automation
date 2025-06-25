@@ -48,3 +48,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Refactor the data layer to separate read and write paths
+
+# Implement fallback to default value when config key is missing
