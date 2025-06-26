@@ -50,3 +50,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Implement fallback to default value when config key is missing
+
+# Simplify the build script by using the same steps for dev and prod
