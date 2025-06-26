@@ -66,3 +66,6 @@
 
 ## 2025-06-23
 - Fix issue where empty input was not validated before passing to the parser
+
+## 2025-06-26
+- Remove deprecated CLI flag and update docs to use the new option
