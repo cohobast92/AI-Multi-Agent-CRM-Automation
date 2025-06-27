@@ -36,3 +36,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Fix the test that was flaky due to reliance on system time
+
+# Update the API docs with the new query parameters and examples

@@ -202,3 +202,5 @@ python main.py
 - Refactor config loading into a separate module for better testability
 
 - Update the changelog with the fixes included in this release
+
+- Simplify the auth flow by using a single token source
