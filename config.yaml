@@ -36,3 +36,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Support optional config file path via env var for easier deployment
+
+# Clean up duplicate logic between the sync and async code paths

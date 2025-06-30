@@ -75,3 +75,6 @@
 
 ## 2025-06-30
 - Implement a small in-memory cache for the config to avoid re-reading
+
+## 2025-06-30
+- Refactor the helper to accept an optional callback for progress

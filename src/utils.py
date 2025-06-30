@@ -46,3 +46,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Implement a simple health check endpoint for the load balancer
+
+# Add integration test that covers the full flow from request to response
