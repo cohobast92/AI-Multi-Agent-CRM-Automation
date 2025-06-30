@@ -204,3 +204,5 @@ python main.py
 - Update the changelog with the fixes included in this release
 
 - Simplify the auth flow by using a single token source
+
+- Simplify the CLI by merging the two similar subcommands into one
