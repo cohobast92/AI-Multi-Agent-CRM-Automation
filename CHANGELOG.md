@@ -69,3 +69,6 @@
 
 ## 2025-06-26
 - Remove deprecated CLI flag and update docs to use the new option
+
+## 2025-06-30
+- Fix incorrect type hint that was causing mypy to fail in CI
