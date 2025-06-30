@@ -46,3 +46,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
