@@ -72,3 +72,6 @@
 
 ## 2025-06-30
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+## 2025-06-30
+- Implement a small in-memory cache for the config to avoid re-reading
