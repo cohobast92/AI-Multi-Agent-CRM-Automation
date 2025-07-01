@@ -48,3 +48,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Fix the encoding issue when reading config files with non-ASCII
