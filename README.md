@@ -208,3 +208,5 @@ python main.py
 - Simplify the CLI by merging the two similar subcommands into one
 
 - Implement proper backoff with jitter for the retry logic
+
+- Clean up duplicate logic between the sync and async code paths
