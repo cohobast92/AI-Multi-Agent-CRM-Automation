@@ -50,3 +50,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Support loading config from multiple files with later overriding earlier

@@ -78,3 +78,6 @@
 
 ## 2025-06-30
 - Refactor the helper to accept an optional callback for progress
+
+## 2025-07-01
+- Bump version to 1.2.0 and add changelog entry for the new features
