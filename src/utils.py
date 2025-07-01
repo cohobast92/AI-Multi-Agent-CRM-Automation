@@ -50,3 +50,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Support optional config file path via env var for easier deployment
+
+# Clean up the deprecated alias and point callers to the new name
