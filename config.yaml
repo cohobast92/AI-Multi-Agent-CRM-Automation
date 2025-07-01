@@ -38,3 +38,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Remove hardcoded credentials and move to env-based configuration

@@ -48,3 +48,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Add integration test that covers the full flow from request to response
+
+# Support optional config file path via env var for easier deployment

@@ -52,3 +52,5 @@
 # Implement fallback to default value when config key is missing
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Simplify error messages so they are actionable for the end user
