@@ -206,3 +206,5 @@ python main.py
 - Simplify the auth flow by using a single token source
 
 - Simplify the CLI by merging the two similar subcommands into one
+
+- Implement proper backoff with jitter for the retry logic
