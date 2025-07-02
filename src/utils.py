@@ -54,3 +54,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Support passing options through the config file as well as CLI
+
+# Implement a small in-memory cache for the config to avoid re-reading
