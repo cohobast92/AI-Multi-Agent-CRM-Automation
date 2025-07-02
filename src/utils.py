@@ -52,3 +52,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Support passing options through the config file as well as CLI
