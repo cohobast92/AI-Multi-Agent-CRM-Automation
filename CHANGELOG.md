@@ -87,3 +87,6 @@
 
 ## 2025-07-02
 - Bump the tool version and update the pre-commit hook config
+
+## 2025-07-03
+- Implement basic rate limiting to avoid overwhelming the downstream service
