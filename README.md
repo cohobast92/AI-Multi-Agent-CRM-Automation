@@ -210,3 +210,5 @@ python main.py
 - Implement proper backoff with jitter for the retry logic
 
 - Clean up duplicate logic between the sync and async code paths
+
+- Clean up the formatting and run the linter on the changed files
