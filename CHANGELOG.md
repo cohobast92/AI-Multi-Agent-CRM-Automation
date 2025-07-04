@@ -93,3 +93,6 @@
 
 ## 2025-07-04
 - Clean up unused imports and fix formatting to match the project style guide
+
+## 2025-07-04
+- Fix race condition in the cache that could return stale data under load
