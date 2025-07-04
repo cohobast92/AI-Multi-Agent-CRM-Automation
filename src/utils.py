@@ -56,3 +56,5 @@
 # Support passing options through the config file as well as CLI
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Add a smoke test that runs in CI to catch obvious regressions
