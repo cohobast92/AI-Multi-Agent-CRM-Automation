@@ -58,3 +58,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Fix bug where the parser would hang on malformed input
+
+# Improve error message when the required env var is not set
