@@ -60,3 +60,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Improve error message when the required env var is not set
+
+# Refactor the client to use async context manager for the session
