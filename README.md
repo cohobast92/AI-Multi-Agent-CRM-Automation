@@ -212,3 +212,5 @@ python main.py
 - Clean up duplicate logic between the sync and async code paths
 
 - Clean up the formatting and run the linter on the changed files
+
+- Simplify the auth flow by using a single token source
