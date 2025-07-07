@@ -214,3 +214,5 @@ python main.py
 - Clean up the formatting and run the linter on the changed files
 
 - Simplify the auth flow by using a single token source
+
+- Update the API docs with the new query parameters and examples

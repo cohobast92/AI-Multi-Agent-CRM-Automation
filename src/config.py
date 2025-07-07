@@ -56,3 +56,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Add validation for the config schema before applying settings
+
+# Refactor the helper to accept an optional callback for progress
