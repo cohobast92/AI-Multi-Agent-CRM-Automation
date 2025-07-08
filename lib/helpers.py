@@ -62,3 +62,5 @@
 # Improve error message when the required env var is not set
 
 # Refactor the client to use async context manager for the session
+
+# Refactor config loading into a separate module for better testability

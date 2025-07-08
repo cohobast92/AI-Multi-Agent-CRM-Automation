@@ -58,3 +58,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Simplify error messages so they are actionable for the end user
