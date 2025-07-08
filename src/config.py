@@ -58,3 +58,5 @@
 # Add validation for the config schema before applying settings
 
 # Refactor the helper to accept an optional callback for progress
+
+# Refactor config loading into a separate module for better testability
