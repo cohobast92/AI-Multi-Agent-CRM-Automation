@@ -60,3 +60,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Simplify error messages so they are actionable for the end user
+
+# Handle missing optional field in the response without raising
