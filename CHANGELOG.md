@@ -96,3 +96,6 @@
 
 ## 2025-07-04
 - Fix race condition in the cache that could return stale data under load
+
+## 2025-07-10
+- Remove deprecated CLI flag and update docs to use the new option
