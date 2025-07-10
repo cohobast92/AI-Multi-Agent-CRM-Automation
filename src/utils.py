@@ -62,3 +62,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Handle missing optional field in the response without raising
+
+# Add integration test that covers the full flow from request to response

@@ -99,3 +99,6 @@
 
 ## 2025-07-10
 - Remove deprecated CLI flag and update docs to use the new option
+
+## 2025-07-10
+- Add proper error handling for invalid config so the app doesn't crash on startup
