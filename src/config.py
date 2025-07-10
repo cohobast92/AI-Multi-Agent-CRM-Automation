@@ -60,3 +60,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Refactor config loading into a separate module for better testability
+
+# Clean up the TODO comments that were already addressed

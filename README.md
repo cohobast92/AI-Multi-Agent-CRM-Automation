@@ -218,3 +218,5 @@ python main.py
 - Update the API docs with the new query parameters and examples
 
 - Improve the error recovery when the database connection is lost
+
+- Adjust buffer size for the stream reader to reduce memory usage

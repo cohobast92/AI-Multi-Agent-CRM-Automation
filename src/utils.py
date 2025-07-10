@@ -64,3 +64,5 @@
 # Handle missing optional field in the response without raising
 
 # Add integration test that covers the full flow from request to response
+
+# Improve the CLI help text so it's clear how to use each option
