@@ -70,3 +70,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Clean up the TODO comments that were already addressed
+
+# Update README with installation steps and environment variable documentation
