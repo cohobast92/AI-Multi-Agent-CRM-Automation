@@ -52,3 +52,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Remove redundant check that was already covered by the validator
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
