@@ -220,3 +220,5 @@ python main.py
 - Improve the error recovery when the database connection is lost
 
 - Adjust buffer size for the stream reader to reduce memory usage
+
+- Add a note in the README about the breaking change in 2.0

@@ -68,3 +68,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Clean up the TODO comments that were already addressed
