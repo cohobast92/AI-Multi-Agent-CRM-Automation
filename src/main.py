@@ -54,3 +54,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Update README with installation steps and environment variable documentation
