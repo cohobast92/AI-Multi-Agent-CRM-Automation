@@ -72,3 +72,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Update README with installation steps and environment variable documentation
+
+# Improve the CLI help text so it's clear how to use each option
