@@ -226,3 +226,5 @@ python main.py
 - Fix the off-by-one error in the date range iterator
 
 - Fix the test that was flaky due to reliance on system time
+
+- Correct the docstring to match the actual behavior of the function

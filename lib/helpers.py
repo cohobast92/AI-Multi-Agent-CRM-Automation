@@ -66,3 +66,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Remove the temporary debug endpoint before the release
+
+# Bump the version and tag the release in the repo
