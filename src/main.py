@@ -58,3 +58,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Implement request ID propagation for better tracing across services
+
+# Bump the dependency to fix the compatibility issue with Python 3.12

@@ -108,3 +108,6 @@
 
 ## 2025-07-14
 - Adjust log level for noisy messages that were filling the logs
+
+## 2025-07-14
+- Bump the tool version and update the pre-commit hook config
