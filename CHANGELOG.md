@@ -105,3 +105,6 @@
 
 ## 2025-07-14
 - Implement a simple metrics endpoint for Prometheus scraping
+
+## 2025-07-14
+- Adjust log level for noisy messages that were filling the logs

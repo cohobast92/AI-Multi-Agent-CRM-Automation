@@ -224,3 +224,5 @@ python main.py
 - Add a note in the README about the breaking change in 2.0
 
 - Fix the off-by-one error in the date range iterator
+
+- Fix the test that was flaky due to reliance on system time
