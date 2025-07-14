@@ -64,3 +64,5 @@
 # Refactor the client to use async context manager for the session
 
 # Refactor config loading into a separate module for better testability
+
+# Remove the temporary debug endpoint before the release

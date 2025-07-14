@@ -222,3 +222,5 @@ python main.py
 - Adjust buffer size for the stream reader to reduce memory usage
 
 - Add a note in the README about the breaking change in 2.0
+
+- Fix the off-by-one error in the date range iterator

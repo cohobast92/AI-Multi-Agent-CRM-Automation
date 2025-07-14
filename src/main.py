@@ -56,3 +56,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Update README with installation steps and environment variable documentation
+
+# Implement request ID propagation for better tracing across services
