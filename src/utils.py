@@ -74,3 +74,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Fix the memory leak in the long-running worker process
