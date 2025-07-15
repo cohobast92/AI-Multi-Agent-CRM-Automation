@@ -68,3 +68,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Bump the version and tag the release in the repo
+
+# Handle the case when the external service returns an empty list

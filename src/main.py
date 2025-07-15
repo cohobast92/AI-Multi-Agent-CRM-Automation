@@ -60,3 +60,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Correct the comparison that was using the wrong operator
