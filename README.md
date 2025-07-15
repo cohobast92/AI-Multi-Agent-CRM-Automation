@@ -228,3 +228,5 @@ python main.py
 - Fix the test that was flaky due to reliance on system time
 
 - Correct the docstring to match the actual behavior of the function
+
+- Correct the timestamp format to use ISO 8601 for consistency
