@@ -114,3 +114,6 @@
 
 ## 2025-07-15
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+## 2025-07-15
+- Clean up the formatting and run the linter on the changed files

@@ -62,3 +62,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Clean up the TODO comments that were already addressed
+
+# Update documentation to reflect the new API and usage examples
