@@ -120,3 +120,6 @@
 
 ## 2025-07-16
 - Bump the tool version and update the pre-commit hook config
+
+## 2025-07-16
+- Clean up the commented-out code that was left from debugging
