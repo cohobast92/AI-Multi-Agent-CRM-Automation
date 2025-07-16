@@ -117,3 +117,6 @@
 
 ## 2025-07-15
 - Clean up the formatting and run the linter on the changed files
+
+## 2025-07-16
+- Bump the tool version and update the pre-commit hook config
