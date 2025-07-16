@@ -76,3 +76,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Fix the memory leak in the long-running worker process
+
+# Remove the feature flag now that the feature is fully rolled out
