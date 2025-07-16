@@ -80,3 +80,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Improve logging so we can trace requests through the pipeline in production
