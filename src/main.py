@@ -68,3 +68,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Clean up the formatting and run the linter on the changed files
+
+# Correct the default so it matches what the documentation says
