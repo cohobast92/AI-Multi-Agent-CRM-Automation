@@ -68,3 +68,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Remove the experimental feature that didn't make it into the release
+
+# Bump the CI image to use the latest stable runner version

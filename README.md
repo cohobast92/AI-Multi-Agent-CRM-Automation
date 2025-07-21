@@ -230,3 +230,5 @@ python main.py
 - Correct the docstring to match the actual behavior of the function
 
 - Correct the timestamp format to use ISO 8601 for consistency
+
+- Support loading config from multiple files with later overriding earlier

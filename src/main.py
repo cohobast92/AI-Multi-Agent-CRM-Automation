@@ -70,3 +70,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Correct the default so it matches what the documentation says
+
+# Refactor exports so the public API is clearer and easier to use
