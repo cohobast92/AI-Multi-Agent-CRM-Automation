@@ -232,3 +232,5 @@ python main.py
 - Correct the timestamp format to use ISO 8601 for consistency
 
 - Support loading config from multiple files with later overriding earlier
+
+- Support optional config file path via env var for easier deployment
