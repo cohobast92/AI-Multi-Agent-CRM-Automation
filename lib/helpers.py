@@ -70,3 +70,5 @@
 # Bump the version and tag the release in the repo
 
 # Handle the case when the external service returns an empty list
+
+# Add a comment explaining why we disable the linter on this line
