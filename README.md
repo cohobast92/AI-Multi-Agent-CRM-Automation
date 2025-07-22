@@ -234,3 +234,5 @@ python main.py
 - Support loading config from multiple files with later overriding earlier
 
 - Support optional config file path via env var for easier deployment
+
+- Simplify the config merge logic so overrides are predictable
