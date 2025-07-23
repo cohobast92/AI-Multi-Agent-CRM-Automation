@@ -236,3 +236,5 @@ python main.py
 - Support optional config file path via env var for easier deployment
 
 - Simplify the config merge logic so overrides are predictable
+
+- Update dependencies and resolve compatibility warning from pytest
