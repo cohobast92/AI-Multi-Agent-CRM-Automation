@@ -72,3 +72,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Update README with installation steps and environment variable documentation
+
+# Adjust the queue size to prevent drops under burst traffic
