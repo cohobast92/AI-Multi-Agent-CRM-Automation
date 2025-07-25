@@ -72,3 +72,5 @@
 # Correct the default so it matches what the documentation says
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Update the contributing guide with the new review process
