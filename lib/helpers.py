@@ -80,3 +80,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Handle connection reset by the peer without crashing the worker
+
+# Update the license file and add the new third-party notices
