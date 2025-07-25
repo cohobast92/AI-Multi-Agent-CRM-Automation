@@ -68,3 +68,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Improve the default config so it works out of the box for dev
+
+# Update the changelog with the fixes included in this release
