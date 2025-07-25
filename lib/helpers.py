@@ -78,3 +78,5 @@
 # Support passing secrets via a separate file for security
 
 # Refactor config loading into a separate module for better testability
+
+# Handle connection reset by the peer without crashing the worker
