@@ -74,3 +74,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Update the contributing guide with the new review process
+
+# Simplify error messages so they are actionable for the end user

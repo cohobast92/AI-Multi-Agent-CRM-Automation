@@ -66,3 +66,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Correct typo in the error message shown when validation fails
+
+# Improve the default config so it works out of the box for dev

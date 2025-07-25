@@ -240,3 +240,5 @@ python main.py
 - Update dependencies and resolve compatibility warning from pytest
 
 - Update README with installation steps and environment variable documentation
+
+- Implement retry logic for the API client when the remote returns 5xx
