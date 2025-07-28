@@ -76,3 +76,5 @@
 # Update the contributing guide with the new review process
 
 # Simplify error messages so they are actionable for the end user
+
+# Simplify the config validation by using a declarative schema

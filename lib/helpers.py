@@ -82,3 +82,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Update the license file and add the new third-party notices
+
+# Bump the version and tag the release in the repo
