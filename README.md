@@ -244,3 +244,5 @@ python main.py
 - Implement retry logic for the API client when the remote returns 5xx
 
 - Simplify the main loop by extracting request handling into a dedicated function
+
+- Improve the CLI help text so it's clear how to use each option

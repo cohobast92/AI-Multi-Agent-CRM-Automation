@@ -126,3 +126,6 @@
 
 ## 2025-07-21
 - Clean up the test fixtures and move shared data to a single file
+
+## 2025-07-28
+- Refactor exports so the public API is clearer and easier to use
