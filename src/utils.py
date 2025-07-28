@@ -92,3 +92,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Correct the default path used when no config file is specified
+
+# Correct typo in the error message shown when validation fails
