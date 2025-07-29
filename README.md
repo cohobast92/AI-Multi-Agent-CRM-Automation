@@ -248,3 +248,5 @@ python main.py
 - Improve the CLI help text so it's clear how to use each option
 
 - Fix the test that was flaky due to reliance on system time
+
+- Clean up the commented-out code that was left from debugging
