@@ -129,3 +129,6 @@
 
 ## 2025-07-28
 - Refactor exports so the public API is clearer and easier to use
+
+## 2025-07-29
+- Add a smoke test that runs in CI to catch obvious regressions
