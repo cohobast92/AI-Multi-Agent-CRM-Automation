@@ -132,3 +132,6 @@
 
 ## 2025-07-29
 - Add a smoke test that runs in CI to catch obvious regressions
+
+## 2025-07-29
+- Support loading config from multiple files with later overriding earlier

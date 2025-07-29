@@ -78,3 +78,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Refactor the helper to accept an optional callback for progress
+
+# Support optional config file path via env var for easier deployment
