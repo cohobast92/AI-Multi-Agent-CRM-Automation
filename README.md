@@ -250,3 +250,5 @@ python main.py
 - Fix the test that was flaky due to reliance on system time
 
 - Clean up the commented-out code that was left from debugging
+
+- Fix incorrect type hint that was causing mypy to fail in CI
