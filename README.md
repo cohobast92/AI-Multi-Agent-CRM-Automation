@@ -254,3 +254,5 @@ python main.py
 - Fix incorrect type hint that was causing mypy to fail in CI
 
 - Clean up unused imports and fix formatting to match the project style guide
+
+- Support config reload without restart via SIGHUP or file watch
