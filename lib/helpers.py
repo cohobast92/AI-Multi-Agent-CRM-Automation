@@ -88,3 +88,5 @@
 # Correct the default path used when no config file is specified
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Support both YAML and JSON config formats for flexibility
