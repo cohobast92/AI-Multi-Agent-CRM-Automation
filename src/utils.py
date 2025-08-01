@@ -94,3 +94,5 @@
 # Correct the default path used when no config file is specified
 
 # Correct typo in the error message shown when validation fails
+
+# Refactor exports so the public API is clearer and easier to use

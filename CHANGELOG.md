@@ -135,3 +135,6 @@
 
 ## 2025-07-29
 - Support loading config from multiple files with later overriding earlier
+
+## 2025-08-01
+- Clean up leftover code from the previous implementation
