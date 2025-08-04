@@ -141,3 +141,6 @@
 
 ## 2025-08-04
 - Add a smoke test that runs in CI to catch obvious regressions
+
+## 2025-08-04
+- Simplify the config validation by using a declarative schema

@@ -82,3 +82,5 @@
 # Refactor the client to use async context manager for the session
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Update dependencies and resolve compatibility warning from pytest

@@ -94,3 +94,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Refactor config loading into a separate module for better testability
+
+# Support loading config from multiple files with later overriding earlier
