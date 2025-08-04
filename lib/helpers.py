@@ -90,3 +90,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Support both YAML and JSON config formats for flexibility
+
+# Adjust log level for noisy messages that were filling the logs
