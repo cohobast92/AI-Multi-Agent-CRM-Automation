@@ -96,3 +96,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Implement proper cleanup of resources when the process receives SIGTERM
