@@ -138,3 +138,6 @@
 
 ## 2025-08-01
 - Clean up leftover code from the previous implementation
+
+## 2025-08-04
+- Add a smoke test that runs in CI to catch obvious regressions
