@@ -258,3 +258,5 @@ python main.py
 - Support config reload without restart via SIGHUP or file watch
 
 - Implement a small in-memory cache for the config to avoid re-reading
+
+- Support both relative and absolute paths for the config file
