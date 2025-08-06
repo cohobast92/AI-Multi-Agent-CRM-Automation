@@ -98,3 +98,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Remove the deprecated wrapper and use the library API directly
