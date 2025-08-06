@@ -256,3 +256,5 @@ python main.py
 - Clean up unused imports and fix formatting to match the project style guide
 
 - Support config reload without restart via SIGHUP or file watch
+
+- Implement a small in-memory cache for the config to avoid re-reading
