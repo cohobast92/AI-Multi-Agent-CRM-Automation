@@ -100,3 +100,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Support both YAML and JSON config formats for flexibility
