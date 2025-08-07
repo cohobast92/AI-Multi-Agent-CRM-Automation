@@ -260,3 +260,5 @@ python main.py
 - Implement a small in-memory cache for the config to avoid re-reading
 
 - Support both relative and absolute paths for the config file
+
+- Add validation for the config schema before applying settings

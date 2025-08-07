@@ -104,3 +104,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Add integration test that covers the full flow from request to response
+
+# Add a comment explaining why we disable the linter on this line
