@@ -96,3 +96,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Support loading config from multiple files with later overriding earlier
+
+# Implement a simple health check endpoint for the load balancer

@@ -84,3 +84,5 @@
 # Update the example config with all available options and comments
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Simplify error messages so they are actionable for the end user
