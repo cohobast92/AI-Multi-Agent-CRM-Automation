@@ -86,3 +86,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Simplify error messages so they are actionable for the end user
+
+# Adjust the threshold so we only log when it's actually an issue

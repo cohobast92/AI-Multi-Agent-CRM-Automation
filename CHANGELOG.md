@@ -144,3 +144,6 @@
 
 ## 2025-08-04
 - Simplify the config validation by using a declarative schema
+
+## 2025-08-08
+- Remove redundant check that was already covered by the validator

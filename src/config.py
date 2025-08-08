@@ -80,3 +80,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Support optional config file path via env var for easier deployment
+
+# Improve the CLI help text so it's clear how to use each option
