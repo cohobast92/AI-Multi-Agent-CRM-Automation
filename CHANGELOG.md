@@ -147,3 +147,6 @@
 
 ## 2025-08-08
 - Remove redundant check that was already covered by the validator
+
+## 2025-08-08
+- Add a comment explaining why we disable the linter on this line
