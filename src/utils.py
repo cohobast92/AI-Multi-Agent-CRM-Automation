@@ -108,3 +108,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Remove deprecated CLI flag and update docs to use the new option

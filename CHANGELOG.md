@@ -150,3 +150,6 @@
 
 ## 2025-08-08
 - Add a comment explaining why we disable the linter on this line
+
+## 2025-08-12
+- Adjust the threshold so we only log when it's actually an issue
