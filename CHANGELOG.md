@@ -153,3 +153,6 @@
 
 ## 2025-08-12
 - Adjust the threshold so we only log when it's actually an issue
+
+## 2025-08-12
+- Simplify the validation flow by reusing the same schema

@@ -84,3 +84,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Implement proper backoff with jitter for the retry logic
+
+# Support config reload without restart via SIGHUP or file watch
