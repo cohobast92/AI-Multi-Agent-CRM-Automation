@@ -112,3 +112,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Handle the partial write case and retry the remaining bytes
+
+# Improve error message when the required env var is not set
