@@ -100,3 +100,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Improve the default config so it works out of the box for dev
