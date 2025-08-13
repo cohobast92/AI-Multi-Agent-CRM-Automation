@@ -90,3 +90,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Implement proper backoff with jitter for the retry logic
+
+# Fix the ordering of middleware so auth runs before the handler
