@@ -102,3 +102,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Improve the default config so it works out of the box for dev
+
+# Adjust default timeout value to prevent premature connection drops

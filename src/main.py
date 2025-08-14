@@ -90,3 +90,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Improve performance by caching the result of the expensive lookup
+
+# Improve test coverage for the helpers module to above 90%

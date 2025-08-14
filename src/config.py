@@ -86,3 +86,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Implement a simple health check endpoint for the load balancer
