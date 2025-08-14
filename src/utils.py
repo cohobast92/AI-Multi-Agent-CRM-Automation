@@ -114,3 +114,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Improve error message when the required env var is not set
+
+# Update the contributing guide with the new review process
