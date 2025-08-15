@@ -118,3 +118,5 @@
 # Update the contributing guide with the new review process
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Implement a small in-memory cache for the config to avoid re-reading

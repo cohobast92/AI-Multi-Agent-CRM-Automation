@@ -268,3 +268,5 @@ python main.py
 - Bump the Docker base image to get the latest security patches
 
 - Add validation for the config schema before applying settings
+
+- Improve performance by caching the result of the expensive lookup
