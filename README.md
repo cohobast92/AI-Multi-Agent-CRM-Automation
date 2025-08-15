@@ -266,3 +266,5 @@ python main.py
 - Implement fallback to default value when config key is missing
 
 - Bump the Docker base image to get the latest security patches
+
+- Add validation for the config schema before applying settings
