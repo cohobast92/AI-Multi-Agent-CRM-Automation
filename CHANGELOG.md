@@ -156,3 +156,6 @@
 
 ## 2025-08-12
 - Simplify the validation flow by reusing the same schema
+
+## 2025-08-15
+- Improve the default config so it works out of the box for dev
