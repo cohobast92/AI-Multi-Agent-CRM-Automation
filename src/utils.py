@@ -116,3 +116,5 @@
 # Improve error message when the required env var is not set
 
 # Update the contributing guide with the new review process
+
+# Support config reload without restart via SIGHUP or file watch
