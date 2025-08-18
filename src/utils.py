@@ -124,3 +124,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Clean up debug print statements before the release
+
+# Implement fallback to default value when config key is missing
