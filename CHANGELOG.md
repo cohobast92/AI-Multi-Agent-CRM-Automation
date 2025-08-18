@@ -159,3 +159,6 @@
 
 ## 2025-08-15
 - Improve the default config so it works out of the box for dev
+
+## 2025-08-18
+- Support both relative and absolute paths for the config file
