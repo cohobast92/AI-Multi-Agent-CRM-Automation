@@ -162,3 +162,6 @@
 
 ## 2025-08-18
 - Support both relative and absolute paths for the config file
+
+## 2025-08-19
+- Implement basic rate limiting to avoid overwhelming the downstream service

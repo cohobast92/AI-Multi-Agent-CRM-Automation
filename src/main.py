@@ -98,3 +98,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
