@@ -90,3 +90,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Remove obsolete workaround now that the upstream bug is fixed
