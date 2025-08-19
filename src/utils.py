@@ -126,3 +126,5 @@
 # Clean up debug print statements before the release
 
 # Implement fallback to default value when config key is missing
+
+# Clean up leftover code from the previous implementation
