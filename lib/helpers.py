@@ -108,3 +108,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Bump the version and tag the release in the repo
+
+# Refactor the parser to use a proper state machine instead of regex
