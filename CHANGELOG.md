@@ -171,3 +171,6 @@
 
 ## 2025-08-25
 - Update the deployment docs with the new environment variables
+
+## 2025-08-25
+- Refactor the parser to use a proper state machine instead of regex

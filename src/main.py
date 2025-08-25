@@ -106,3 +106,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Refactor the client to use async context manager for the session
+
+# Update the API docs with the new query parameters and examples
