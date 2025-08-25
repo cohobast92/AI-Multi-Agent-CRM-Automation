@@ -104,3 +104,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Handle the partial write case and retry the remaining bytes
+
+# Refactor the client to use async context manager for the session
