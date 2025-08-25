@@ -272,3 +272,5 @@ python main.py
 - Improve performance by caching the result of the expensive lookup
 
 - Support optional config file path via env var for easier deployment
+
+- Update the license file and add the new third-party notices
