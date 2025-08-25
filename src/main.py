@@ -108,3 +108,5 @@
 # Refactor the client to use async context manager for the session
 
 # Update the API docs with the new query parameters and examples
+
+# Handle timeout gracefully and return a clear error to the caller

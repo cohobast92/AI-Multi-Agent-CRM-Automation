@@ -174,3 +174,6 @@
 
 ## 2025-08-25
 - Refactor the parser to use a proper state machine instead of regex
+
+## 2025-08-25
+- Clean up the TODO comments that were already addressed
