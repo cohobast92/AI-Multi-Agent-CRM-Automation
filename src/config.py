@@ -96,3 +96,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Improve error message when the required env var is not set
+
+# Support custom headers in the client for API key or auth tokens

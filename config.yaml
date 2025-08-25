@@ -92,3 +92,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Support passing options through the config file as well as CLI
