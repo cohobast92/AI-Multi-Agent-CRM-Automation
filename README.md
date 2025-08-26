@@ -276,3 +276,5 @@ python main.py
 - Update the license file and add the new third-party notices
 
 - Refactor error handling to use a custom exception hierarchy
+
+- Support passing secrets via a separate file for security

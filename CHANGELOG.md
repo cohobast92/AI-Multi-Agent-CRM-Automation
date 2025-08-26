@@ -183,3 +183,6 @@
 
 ## 2025-08-26
 - Clean up the formatting and run the linter on the changed files
+
+## 2025-08-26
+- Adjust the pool size to match the actual concurrency we need
