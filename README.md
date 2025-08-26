@@ -274,3 +274,5 @@ python main.py
 - Support optional config file path via env var for easier deployment
 
 - Update the license file and add the new third-party notices
+
+- Refactor error handling to use a custom exception hierarchy

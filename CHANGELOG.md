@@ -180,3 +180,6 @@
 
 ## 2025-08-26
 - Simplify the config merge logic so overrides are predictable
+
+## 2025-08-26
+- Clean up the formatting and run the linter on the changed files
