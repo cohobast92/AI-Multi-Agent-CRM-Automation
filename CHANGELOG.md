@@ -177,3 +177,6 @@
 
 ## 2025-08-25
 - Clean up the TODO comments that were already addressed
+
+## 2025-08-26
+- Simplify the config merge logic so overrides are predictable

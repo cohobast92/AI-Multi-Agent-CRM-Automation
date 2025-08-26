@@ -130,3 +130,5 @@
 # Clean up leftover code from the previous implementation
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Bump version to 1.2.0 and add changelog entry for the new features
