@@ -110,3 +110,5 @@
 # Bump the version and tag the release in the repo
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Handle the redirect response and follow it to get the final resource

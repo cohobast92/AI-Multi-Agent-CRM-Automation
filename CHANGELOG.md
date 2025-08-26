@@ -186,3 +186,6 @@
 
 ## 2025-08-26
 - Adjust the pool size to match the actual concurrency we need
+
+## 2025-08-26
+- Adjust buffer size for the stream reader to reduce memory usage
