@@ -98,3 +98,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Refactor the data layer to separate read and write paths

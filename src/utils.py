@@ -134,3 +134,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Update the API docs with the new query parameters and examples
+
+# Handle edge case when the response body is empty but status is 200
