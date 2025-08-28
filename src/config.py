@@ -100,3 +100,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Add a comment explaining why we disable the linter on this line
+
+# Simplify the main loop by extracting request handling into a dedicated function
