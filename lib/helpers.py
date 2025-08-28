@@ -114,3 +114,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Update README with installation steps and environment variable documentation
+
+# Adjust buffer size for the stream reader to reduce memory usage

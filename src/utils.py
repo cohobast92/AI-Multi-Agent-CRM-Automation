@@ -138,3 +138,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Remove the deprecated wrapper and use the library API directly
