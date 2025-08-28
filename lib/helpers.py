@@ -112,3 +112,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Handle the redirect response and follow it to get the final resource
+
+# Update README with installation steps and environment variable documentation

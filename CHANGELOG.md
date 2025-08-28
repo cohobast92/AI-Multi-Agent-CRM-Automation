@@ -192,3 +192,6 @@
 
 ## 2025-08-28
 - Correct the formula used for calculating the backoff delay
+
+## 2025-08-28
+- Implement a simple metrics endpoint for Prometheus scraping
