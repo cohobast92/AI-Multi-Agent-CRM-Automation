@@ -100,3 +100,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Refactor the data layer to separate read and write paths
+
+# Update the license file and add the new third-party notices

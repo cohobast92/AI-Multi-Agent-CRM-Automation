@@ -189,3 +189,6 @@
 
 ## 2025-08-26
 - Adjust buffer size for the stream reader to reduce memory usage
+
+## 2025-08-28
+- Correct the formula used for calculating the backoff delay

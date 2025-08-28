@@ -112,3 +112,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Add integration test that covers the full flow from request to response
