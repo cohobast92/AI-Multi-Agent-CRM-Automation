@@ -114,3 +114,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Add integration test that covers the full flow from request to response
+
+# Simplify the CLI by merging the two similar subcommands into one
