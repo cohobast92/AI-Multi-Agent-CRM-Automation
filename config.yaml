@@ -102,3 +102,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Update the license file and add the new third-party notices
+
+# Add proper error handling for invalid config so the app doesn't crash on startup

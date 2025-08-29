@@ -278,3 +278,5 @@ python main.py
 - Refactor error handling to use a custom exception hierarchy
 
 - Support passing secrets via a separate file for security
+
+- Improve logging so we can trace requests through the pipeline in production
