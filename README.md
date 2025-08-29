@@ -280,3 +280,5 @@ python main.py
 - Support passing secrets via a separate file for security
 
 - Improve logging so we can trace requests through the pipeline in production
+
+- Bump the tool version and update the pre-commit hook config
