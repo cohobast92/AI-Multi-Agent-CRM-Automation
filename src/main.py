@@ -116,3 +116,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Update the contributing guide with the new review process
