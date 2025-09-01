@@ -195,3 +195,6 @@
 
 ## 2025-08-28
 - Implement a simple metrics endpoint for Prometheus scraping
+
+## 2025-09-01
+- Implement a small in-memory cache for the config to avoid re-reading

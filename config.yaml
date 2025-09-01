@@ -106,3 +106,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Fix bug where the parser would hang on malformed input
+
+# Add validation for the config schema before applying settings
