@@ -140,3 +140,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Support passing secrets via a separate file for security
