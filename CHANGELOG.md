@@ -207,3 +207,6 @@
 
 ## 2025-09-02
 - Simplify error messages so they are actionable for the end user
+
+## 2025-09-02
+- Improve the startup time by lazy-loading the heavy modules
