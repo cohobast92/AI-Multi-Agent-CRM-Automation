@@ -104,3 +104,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Handle missing optional field in the response without raising
+
+# Implement basic rate limiting to avoid overwhelming the downstream service

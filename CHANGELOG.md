@@ -198,3 +198,6 @@
 
 ## 2025-09-01
 - Implement a small in-memory cache for the config to avoid re-reading
+
+## 2025-09-02
+- Correct the default value for the feature flag in production
