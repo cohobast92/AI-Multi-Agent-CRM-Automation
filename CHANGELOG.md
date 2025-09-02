@@ -201,3 +201,6 @@
 
 ## 2025-09-02
 - Correct the default value for the feature flag in production
+
+## 2025-09-02
+- Update the example config with all available options and comments
