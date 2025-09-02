@@ -204,3 +204,6 @@
 
 ## 2025-09-02
 - Update the example config with all available options and comments
+
+## 2025-09-02
+- Simplify error messages so they are actionable for the end user

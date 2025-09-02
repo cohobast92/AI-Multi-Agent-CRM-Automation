@@ -284,3 +284,5 @@ python main.py
 - Bump the tool version and update the pre-commit hook config
 
 - Improve the CLI help text so it's clear how to use each option
+
+- Handle the redirect response and follow it to get the final resource

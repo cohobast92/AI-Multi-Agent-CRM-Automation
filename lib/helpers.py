@@ -118,3 +118,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Refactor the client to use async context manager for the session
+
+# Simplify error messages so they are actionable for the end user
