@@ -110,3 +110,5 @@
 # Add validation for the config schema before applying settings
 
 # Fix the off-by-one error in the date range iterator
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
