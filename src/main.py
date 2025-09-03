@@ -118,3 +118,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Update the contributing guide with the new review process
+
+# Implement a small in-memory cache for the config to avoid re-reading
