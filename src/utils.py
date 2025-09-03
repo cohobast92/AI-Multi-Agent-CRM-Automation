@@ -142,3 +142,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Support passing secrets via a separate file for security
+
+# Refactor the main entry point to make it easier to test

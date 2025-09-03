@@ -210,3 +210,6 @@
 
 ## 2025-09-02
 - Improve the startup time by lazy-loading the heavy modules
+
+## 2025-09-03
+- Improve test coverage for the helpers module to above 90%
