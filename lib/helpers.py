@@ -122,3 +122,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Support custom headers in the client for API key or auth tokens
