@@ -114,3 +114,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Support environment-specific overrides via separate config files
+
+# Simplify the build script by using the same steps for dev and prod

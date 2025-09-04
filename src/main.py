@@ -122,3 +122,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Remove the temporary debug endpoint before the release
+
+# Add integration tests for the new export endpoint

@@ -150,3 +150,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Simplify the config validation by using a declarative schema
+
+# Fix bug where the parser would hang on malformed input
