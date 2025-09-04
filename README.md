@@ -286,3 +286,5 @@ python main.py
 - Improve the CLI help text so it's clear how to use each option
 
 - Handle the redirect response and follow it to get the final resource
+
+- Adjust the queue size to prevent drops under burst traffic

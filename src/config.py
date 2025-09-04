@@ -108,3 +108,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Simplify the config validation by using a declarative schema

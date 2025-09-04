@@ -146,3 +146,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Fix incorrect type hint that was causing mypy to fail in CI
