@@ -116,3 +116,5 @@
 # Support environment-specific overrides via separate config files
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Handle the case when the config file exists but is not readable
