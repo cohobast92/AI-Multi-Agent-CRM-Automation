@@ -118,3 +118,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Handle the case when the config file exists but is not readable
+
+# Bump the tool version and update the pre-commit hook config
