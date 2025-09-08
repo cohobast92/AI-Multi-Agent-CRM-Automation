@@ -124,3 +124,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Support custom headers in the client for API key or auth tokens
+
+# Adjust buffer size for the stream reader to reduce memory usage
