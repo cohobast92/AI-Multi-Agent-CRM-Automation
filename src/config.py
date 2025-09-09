@@ -110,3 +110,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Simplify the config validation by using a declarative schema
+
+# Support optional config file path via env var for easier deployment
