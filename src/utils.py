@@ -152,3 +152,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Fix bug where the parser would hang on malformed input
+
+# Remove the experimental feature that didn't make it into the release
