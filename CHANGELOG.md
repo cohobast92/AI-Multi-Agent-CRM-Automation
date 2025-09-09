@@ -213,3 +213,6 @@
 
 ## 2025-09-03
 - Improve test coverage for the helpers module to above 90%
+
+## 2025-09-09
+- Implement request ID propagation for better tracing across services
