@@ -132,3 +132,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Implement proper backoff with jitter for the retry logic
+
+# Add a unit test for the edge case when the list is empty
