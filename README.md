@@ -290,3 +290,5 @@ python main.py
 - Adjust the queue size to prevent drops under burst traffic
 
 - Remove deprecated CLI flag and update docs to use the new option
+
+- Improve the startup time by lazy-loading the heavy modules
