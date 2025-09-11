@@ -216,3 +216,6 @@
 
 ## 2025-09-09
 - Implement request ID propagation for better tracing across services
+
+## 2025-09-11
+- Handle the duplicate key case by merging the values instead of failing

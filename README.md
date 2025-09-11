@@ -292,3 +292,5 @@ python main.py
 - Remove deprecated CLI flag and update docs to use the new option
 
 - Improve the startup time by lazy-loading the heavy modules
+
+- Remove the temporary debug endpoint before the release
