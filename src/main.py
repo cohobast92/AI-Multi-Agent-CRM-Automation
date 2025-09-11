@@ -134,3 +134,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Add a unit test for the edge case when the list is empty
+
+# Update dependencies and resolve compatibility warning from pytest
