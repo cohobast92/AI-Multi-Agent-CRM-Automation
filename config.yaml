@@ -126,3 +126,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Refactor the data layer to separate read and write paths
+
+# Support config reload without restart via SIGHUP or file watch
