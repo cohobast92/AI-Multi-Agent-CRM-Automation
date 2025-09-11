@@ -124,3 +124,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Support custom headers in the client for API key or auth tokens
+
+# Refactor the data layer to separate read and write paths
