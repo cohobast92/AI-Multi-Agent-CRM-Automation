@@ -219,3 +219,6 @@
 
 ## 2025-09-11
 - Handle the duplicate key case by merging the values instead of failing
+
+## 2025-09-12
+- Update the API docs with the new query parameters and examples

@@ -112,3 +112,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Support optional config file path via env var for easier deployment
+
+# Adjust the batch size to reduce memory usage on large inputs
