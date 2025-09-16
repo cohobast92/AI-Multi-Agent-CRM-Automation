@@ -222,3 +222,6 @@
 
 ## 2025-09-12
 - Update the API docs with the new query parameters and examples
+
+## 2025-09-16
+- Update documentation to reflect the new API and usage examples
