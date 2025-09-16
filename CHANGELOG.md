@@ -225,3 +225,6 @@
 
 ## 2025-09-16
 - Update documentation to reflect the new API and usage examples
+
+## 2025-09-16
+- Improve the startup time by lazy-loading the heavy modules
