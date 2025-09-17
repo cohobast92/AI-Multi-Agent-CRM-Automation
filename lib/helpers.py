@@ -130,3 +130,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Remove the deprecated wrapper and use the library API directly
