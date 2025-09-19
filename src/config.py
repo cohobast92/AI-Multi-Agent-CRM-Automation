@@ -114,3 +114,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Improve logging so we can trace requests through the pipeline in production
