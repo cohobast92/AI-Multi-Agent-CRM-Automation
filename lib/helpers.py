@@ -132,3 +132,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Implement proper backoff with jitter for the retry logic

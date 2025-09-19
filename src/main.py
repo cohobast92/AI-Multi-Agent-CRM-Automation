@@ -136,3 +136,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Adjust log level for noisy messages that were filling the logs
