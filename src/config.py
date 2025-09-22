@@ -122,3 +122,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Handle the case when the config file exists but is not readable
+
+# Add a unit test for the edge case when the list is empty
