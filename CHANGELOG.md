@@ -231,3 +231,6 @@
 
 ## 2025-09-22
 - Add a comment explaining why we disable the linter on this line
+
+## 2025-09-22
+- Fix the encoding issue when reading config files with non-ASCII

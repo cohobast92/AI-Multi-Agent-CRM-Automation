@@ -300,3 +300,5 @@ python main.py
 - Improve the startup time by lazy-loading the heavy modules
 
 - Bump the CI image to use the latest stable runner version
+
+- Adjust default timeout value to prevent premature connection drops
