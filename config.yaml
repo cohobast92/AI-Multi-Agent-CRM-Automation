@@ -130,3 +130,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Simplify the build script by using the same steps for dev and prod
