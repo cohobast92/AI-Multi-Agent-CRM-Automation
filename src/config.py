@@ -118,3 +118,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Correct the comparison that was using the wrong operator
+
+# Clean up the TODO comments that were already addressed
