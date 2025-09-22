@@ -228,3 +228,6 @@
 
 ## 2025-09-16
 - Improve the startup time by lazy-loading the heavy modules
+
+## 2025-09-22
+- Add a comment explaining why we disable the linter on this line

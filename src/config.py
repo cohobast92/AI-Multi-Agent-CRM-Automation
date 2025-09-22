@@ -120,3 +120,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Clean up the TODO comments that were already addressed
+
+# Handle the case when the config file exists but is not readable
