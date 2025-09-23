@@ -302,3 +302,5 @@ python main.py
 - Bump the CI image to use the latest stable runner version
 
 - Adjust default timeout value to prevent premature connection drops
+
+- Update the example config with all available options and comments
