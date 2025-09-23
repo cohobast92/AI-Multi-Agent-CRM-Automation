@@ -304,3 +304,5 @@ python main.py
 - Adjust default timeout value to prevent premature connection drops
 
 - Update the example config with all available options and comments
+
+- Handle connection reset by the peer without crashing the worker
