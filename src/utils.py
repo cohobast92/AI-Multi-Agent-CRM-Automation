@@ -162,3 +162,5 @@
 # Support passing options through the config file as well as CLI
 
 # Adjust the default concurrency limit based on load test results
+
+# Simplify the config merge logic so overrides are predictable
