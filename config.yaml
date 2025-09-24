@@ -136,3 +136,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Support custom headers in the client for API key or auth tokens
