@@ -234,3 +234,6 @@
 
 ## 2025-09-22
 - Fix the encoding issue when reading config files with non-ASCII
+
+## 2025-09-24
+- Add a note in the README about the breaking change in 2.0
