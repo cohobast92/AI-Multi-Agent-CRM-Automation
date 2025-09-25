@@ -130,3 +130,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Remove the deprecated wrapper and use the library API directly
