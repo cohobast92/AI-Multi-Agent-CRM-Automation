@@ -166,3 +166,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Remove the deprecated wrapper and use the library API directly
