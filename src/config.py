@@ -134,3 +134,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Support loading config from multiple files with later overriding earlier
