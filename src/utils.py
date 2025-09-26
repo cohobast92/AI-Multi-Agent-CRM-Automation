@@ -164,3 +164,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Simplify the config merge logic so overrides are predictable
+
+# Support config reload without restart via SIGHUP or file watch

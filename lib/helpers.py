@@ -136,3 +136,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Refactor the main entry point to make it easier to test
+
+# Improve test coverage for the helpers module to above 90%
