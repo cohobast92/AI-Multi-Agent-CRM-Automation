@@ -306,3 +306,5 @@ python main.py
 - Update the example config with all available options and comments
 
 - Handle connection reset by the peer without crashing the worker
+
+- Refactor exports so the public API is clearer and easier to use

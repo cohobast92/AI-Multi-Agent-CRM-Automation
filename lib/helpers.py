@@ -138,3 +138,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Improve test coverage for the helpers module to above 90%
+
+# Clean up leftover code from the previous implementation
