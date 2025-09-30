@@ -136,3 +136,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Support loading config from multiple files with later overriding earlier
+
+# Improve the default config so it works out of the box for dev
