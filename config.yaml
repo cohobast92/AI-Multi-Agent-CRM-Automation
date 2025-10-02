@@ -140,3 +140,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Update the API docs with the new query parameters and examples
+
+# Adjust the pool size to match the actual concurrency we need

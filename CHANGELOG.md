@@ -240,3 +240,6 @@
 
 ## 2025-09-30
 - Simplify error messages so they are actionable for the end user
+
+## 2025-10-02
+- Simplify the validation flow by reusing the same schema

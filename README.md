@@ -308,3 +308,5 @@ python main.py
 - Handle connection reset by the peer without crashing the worker
 
 - Refactor exports so the public API is clearer and easier to use
+
+- Simplify the dependency injection so it's easier to mock in tests
