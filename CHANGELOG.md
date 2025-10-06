@@ -243,3 +243,6 @@
 
 ## 2025-10-02
 - Simplify the validation flow by reusing the same schema
+
+## 2025-10-06
+- Clean up leftover code from the previous implementation
