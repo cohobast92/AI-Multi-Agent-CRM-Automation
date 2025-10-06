@@ -140,3 +140,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Clean up leftover code from the previous implementation
+
+# Support loading config from multiple files with later overriding earlier

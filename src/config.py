@@ -140,3 +140,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Support config reload without restart via SIGHUP or file watch
