@@ -142,3 +142,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Update dependencies and resolve compatibility warning from pytest
