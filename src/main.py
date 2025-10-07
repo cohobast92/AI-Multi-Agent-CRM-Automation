@@ -142,3 +142,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Correct typo in the error message shown when validation fails
+
+# Handle connection reset by the peer without crashing the worker
