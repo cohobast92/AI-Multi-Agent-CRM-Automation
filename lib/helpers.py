@@ -144,3 +144,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Refactor the helper to accept an optional callback for progress
