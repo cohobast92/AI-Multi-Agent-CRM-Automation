@@ -312,3 +312,5 @@ python main.py
 - Simplify the dependency injection so it's easier to mock in tests
 
 - Add a unit test for the edge case when the list is empty
+
+- Improve performance by caching the result of the expensive lookup
