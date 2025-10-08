@@ -146,3 +146,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Refactor the helper to accept an optional callback for progress
+
+# Fix the encoding issue when reading config files with non-ASCII
