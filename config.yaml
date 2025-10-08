@@ -152,3 +152,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Simplify the build script by using the same steps for dev and prod
