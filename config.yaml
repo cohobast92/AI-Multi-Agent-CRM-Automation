@@ -146,3 +146,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Support environment-specific overrides via separate config files
+
+# Support config reload without restart via SIGHUP or file watch

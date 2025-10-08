@@ -144,3 +144,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Handle connection reset by the peer without crashing the worker
+
+# Correct the default so it matches what the documentation says
