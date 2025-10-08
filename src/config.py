@@ -146,3 +146,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Fix race condition in the cache that could return stale data under load
+
+# Simplify the validation flow by reusing the same schema

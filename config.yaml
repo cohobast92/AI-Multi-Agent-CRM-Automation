@@ -150,3 +150,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Simplify error messages so they are actionable for the end user
+
+# Simplify the main loop by extracting request handling into a dedicated function

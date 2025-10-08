@@ -176,3 +176,5 @@
 # Correct the default path used when no config file is specified
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Add integration test that covers the full flow from request to response
