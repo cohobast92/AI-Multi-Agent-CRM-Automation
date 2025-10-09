@@ -146,3 +146,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Correct the default so it matches what the documentation says
+
+# Improve the setup script to check for required tools before running

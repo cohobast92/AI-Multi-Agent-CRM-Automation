@@ -178,3 +178,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Add integration test that covers the full flow from request to response
+
+# Simplify the dependency injection so it's easier to mock in tests
