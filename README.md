@@ -314,3 +314,5 @@ python main.py
 - Add a unit test for the edge case when the list is empty
 
 - Improve performance by caching the result of the expensive lookup
+
+- Clean up the TODO comments that were already addressed

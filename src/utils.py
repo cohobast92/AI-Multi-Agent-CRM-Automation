@@ -180,3 +180,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Adjust log level for noisy messages that were filling the logs
