@@ -148,3 +148,5 @@
 # Correct the default so it matches what the documentation says
 
 # Improve the setup script to check for required tools before running
+
+# Refactor config loading into a separate module for better testability

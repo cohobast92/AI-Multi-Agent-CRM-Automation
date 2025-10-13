@@ -154,3 +154,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Update the API docs with the new query parameters and examples
