@@ -182,3 +182,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Implement fallback to default value when config key is missing
