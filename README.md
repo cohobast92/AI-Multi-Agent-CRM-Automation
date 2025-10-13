@@ -316,3 +316,5 @@ python main.py
 - Improve performance by caching the result of the expensive lookup
 
 - Clean up the TODO comments that were already addressed
+
+- Handle the case when the config file exists but is not readable
