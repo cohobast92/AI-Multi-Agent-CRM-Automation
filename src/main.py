@@ -152,3 +152,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Improve performance by caching the result of the expensive lookup
+
+# Handle connection reset by the peer without crashing the worker
