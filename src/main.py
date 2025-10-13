@@ -154,3 +154,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Handle connection reset by the peer without crashing the worker
+
+# Bump the library version and pin the dependency in requirements

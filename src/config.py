@@ -154,3 +154,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Clean up debug print statements before the release
+
+# Bump the CI image to use the latest stable runner version
