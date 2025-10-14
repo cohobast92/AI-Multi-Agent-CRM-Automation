@@ -156,3 +156,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Bump the library version and pin the dependency in requirements
+
+# Implement proper backoff with jitter for the retry logic
