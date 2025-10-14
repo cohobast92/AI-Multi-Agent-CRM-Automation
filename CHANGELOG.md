@@ -246,3 +246,6 @@
 
 ## 2025-10-06
 - Clean up leftover code from the previous implementation
+
+## 2025-10-14
+- Remove obsolete workaround now that the upstream bug is fixed

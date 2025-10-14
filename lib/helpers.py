@@ -150,3 +150,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Handle the partial write case and retry the remaining bytes

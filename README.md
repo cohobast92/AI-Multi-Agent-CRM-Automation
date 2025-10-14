@@ -318,3 +318,5 @@ python main.py
 - Clean up the TODO comments that were already addressed
 
 - Handle the case when the config file exists but is not readable
+
+- Remove hardcoded credentials and move to env-based configuration
