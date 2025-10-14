@@ -184,3 +184,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Implement fallback to default value when config key is missing
+
+# Correct the comparison that was using the wrong operator
