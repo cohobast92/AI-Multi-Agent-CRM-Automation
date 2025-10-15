@@ -249,3 +249,6 @@
 
 ## 2025-10-14
 - Remove obsolete workaround now that the upstream bug is fixed
+
+## 2025-10-15
+- Support loading config from multiple files with later overriding earlier

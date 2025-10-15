@@ -156,3 +156,5 @@
 # Clean up debug print statements before the release
 
 # Bump the CI image to use the latest stable runner version
+
+# Handle the case when the external service returns an empty list
