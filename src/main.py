@@ -158,3 +158,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Implement proper backoff with jitter for the retry logic
+
+# Simplify the auth flow by using a single token source
