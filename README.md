@@ -320,3 +320,5 @@ python main.py
 - Handle the case when the config file exists but is not readable
 
 - Remove hardcoded credentials and move to env-based configuration
+
+- Fix the off-by-one error in the date range iterator

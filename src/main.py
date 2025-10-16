@@ -160,3 +160,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Simplify the auth flow by using a single token source
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
