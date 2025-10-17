@@ -324,3 +324,5 @@ python main.py
 - Fix the off-by-one error in the date range iterator
 
 - Clean up leftover code from the previous implementation
+
+- Remove the temporary debug endpoint before the release
