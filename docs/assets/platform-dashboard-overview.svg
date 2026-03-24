@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img" aria-label="AI Multi-Agent CRM Automation Dashboard">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 28px Arial, sans-serif; fill: #e2e8f0; }
+      .subtitle { font: 500 16px Arial, sans-serif; fill: #94a3b8; }
+      .cardTitle { font: 700 18px Arial, sans-serif; fill: #cbd5e1; }
+      .metric { font: 700 30px Arial, sans-serif; fill: #f8fafc; }
+      .label { font: 500 14px Arial, sans-serif; fill: #94a3b8; }
+      .status { font: 600 13px Arial, sans-serif; fill: #dbeafe; }
+    </style>
+  </defs>
+
+  <rect width="1400" height="820" fill="url(#bg)"/>
+  <rect x="28" y="26" width="1344" height="768" rx="18" fill="url(#panel)" stroke="#334155"/>
+  <text x="70" y="80" class="title">AI Multi-Agent CRM Automation Dashboard</text>
+  <text x="70" y="110" class="subtitle">Lead discovery, outreach, scheduling, and analytics in one supervised workflow</text>
+
+  <rect x="70" y="145" width="290" height="145" rx="12" fill="#111827" stroke="#334155"/>
+  <text x="90" y="178" class="cardTitle">Qualified Leads</text>
+  <text x="90" y="230" class="metric">142</text>
+  <text x="90" y="258" class="label">+18% this week</text>
+
+  <rect x="385" y="145" width="290" height="145" rx="12" fill="#111827" stroke="#334155"/>
+  <text x="405" y="178" class="cardTitle">Outreach Sent</text>
+  <text x="405" y="230" class="metric">96</text>
+  <text x="405" y="258" class="label">SMTP automation active</text>
+
+  <rect x="700" y="145" width="290" height="145" rx="12" fill="#111827" stroke="#334155"/>
+  <text x="720" y="178" class="cardTitle">Reply Rate</text>
+  <text x="720" y="230" class="metric">34%</text>
+  <text x="720" y="258" class="label">IMAP monitoring live</text>
+
+  <rect x="1015" y="145" width="290" height="145" rx="12" fill="#111827" stroke="#334155"/>
+  <text x="1035" y="178" class="cardTitle">Meetings Booked</text>
+  <text x="1035" y="230" class="metric">28</text>
+  <text x="1035" y="258" class="label">Google Calendar sync</text>
+
+  <rect x="70" y="320" width="790" height="430" rx="12" fill="#0b1220" stroke="#334155"/>
+  <text x="95" y="355" class="cardTitle">Agent Pipeline Status</text>
+
+  <rect x="95" y="380" width="740" height="56" rx="9" fill="#111827" stroke="#1f2937"/>
+  <circle cx="120" cy="408" r="7" fill="#22c55e"/>
+  <text x="140" y="413" class="label">Lead Discovery Agent</text>
+  <text x="640" y="413" class="status">Completed</text>
+
+  <rect x="95" y="450" width="740" height="56" rx="9" fill="#111827" stroke="#1f2937"/>
+  <circle cx="120" cy="478" r="7" fill="#22c55e"/>
+  <text x="140" y="483" class="label">Interaction Agent (Draft + Send)</text>
+  <text x="640" y="483" class="status">Completed</text>
+
+  <rect x="95" y="520" width="740" height="56" rx="9" fill="#111827" stroke="#1f2937"/>
+  <circle cx="120" cy="548" r="7" fill="#f59e0b"/>
+  <text x="140" y="553" class="label">Scheduler Agent (Availability Parsing)</text>
+  <text x="640" y="553" class="status">In Progress</text>
+
+  <rect x="95" y="590" width="740" height="56" rx="9" fill="#111827" stroke="#1f2937"/>
+  <circle cx="120" cy="618" r="7" fill="#3b82f6"/>
+  <text x="140" y="623" class="label">Analytics Agent (Call Insights)</text>
+  <text x="640" y="623" class="status">Queued</text>
+
+  <rect x="885" y="320" width="420" height="430" rx="12" fill="#0b1220" stroke="#334155"/>
+  <text x="910" y="355" class="cardTitle">Supervisor Activity Log</text>
+  <text x="910" y="395" class="label">10:02  Lead shortlist generated (25 accounts)</text>
+  <text x="910" y="430" class="label">10:05  Personalized outreach approved</text>
+  <text x="910" y="465" class="label">10:08  Emails delivered via SMTP</text>
+  <text x="910" y="500" class="label">10:16  Reply detected: ACME Manufacturing</text>
+  <text x="910" y="535" class="label">10:18  Availability extracted from response</text>
+  <text x="910" y="570" class="label">10:20  Calendar event draft created</text>
+  <text x="910" y="605" class="label">10:23  Transcript queued for analytics</text>
+  <text x="910" y="640" class="label">10:25  Summary saved to summary.txt</text>
+
+  <rect x="910" y="680" width="370" height="45" rx="8" fill="#1d4ed8"/>
+  <text x="1030" y="708" text-anchor="middle" class="status">Workflow Healthy</text>
+</svg>
